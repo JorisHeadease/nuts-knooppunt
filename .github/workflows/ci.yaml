@@ -48,7 +48,6 @@ jobs:
     permissions:
       contents: read
       packages: write
-      id-token: write
     uses: ./.github/workflows/build-pep-image.yaml
     secrets: inherit
 
